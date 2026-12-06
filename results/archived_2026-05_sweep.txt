@@ -1,0 +1,35 @@
+=== Fixed Bridge Sweep ===
+  [fixed ] k= 0  max_bc=0.109  gini=0.786  entropy=3.309
+  [fixed ] k= 1  max_bc=0.614  gini=0.855  entropy=2.752
+  [fixed ] k= 2  max_bc=0.436  gini=0.850  entropy=2.888
+  [fixed ] k= 3  max_bc=0.355  gini=0.843  entropy=2.968
+  [fixed ] k= 4  max_bc=0.336  gini=0.838  entropy=3.015
+  [fixed ] k= 5  max_bc=0.324  gini=0.837  entropy=3.033
+  [fixed ] k= 6  max_bc=0.311  gini=0.833  entropy=3.065
+  [fixed ] k= 7  max_bc=0.307  gini=0.829  entropy=3.100
+  [fixed ] k= 8  max_bc=0.301  gini=0.825  entropy=3.126
+  [fixed ] k= 9  max_bc=0.297  gini=0.821  entropy=3.153
+  [fixed ] k=10  max_bc=0.290  gini=0.818  entropy=3.172
+  [fixed ] k=11  max_bc=0.286  gini=0.815  entropy=3.191
+  [fixed ] k=12  max_bc=0.280  gini=0.811  entropy=3.214
+  [fixed ] k=13  max_bc=0.273  gini=0.806  entropy=3.237
+  [fixed ] k=14  max_bc=0.276  gini=0.802  entropy=3.252
+  [fixed ] k=15  max_bc=0.275  gini=0.796  entropy=3.277
+
+=== Random Bridge Sweep ===
+  [random] k= 0  max_bc=0.109±0.000  gini=0.786  entropy=3.309
+  [random] k= 1  max_bc=0.520±0.025  gini=0.854  entropy=2.919
+  [random] k= 2  max_bc=0.414±0.076  gini=0.830  entropy=3.088
+  [random] k= 3  max_bc=0.351±0.061  gini=0.805  entropy=3.250
+  [random] k= 4  max_bc=0.341±0.067  gini=0.799  entropy=3.270
+  [random] k= 5  max_bc=0.329±0.069  gini=0.787  entropy=3.330
+  [random] k= 6  max_bc=0.338±0.068  gini=0.779  entropy=3.358
+  [random] k= 7  max_bc=0.283±0.039  gini=0.767  entropy=3.428
+  [random] k= 8  max_bc=0.294±0.046  gini=0.756  entropy=3.471
+  [random] k= 9  max_bc=0.299±0.045  gini=0.753  entropy=3.474
+  [random] k=10  max_bc=0.278±0.055  gini=0.743  entropy=3.511
+  [random] k=11  max_bc=0.275±0.037  gini=0.741  entropy=3.518
+  [random] k=12  max_bc=0.262±0.041  gini=0.735  entropy=3.549
+  [random] k=13  max_bc=0.271±0.043  gini=0.730  entropy=3.555
+  [random] k=14  max_bc=0.250±0.026  gini=0.726  entropy=3.577
+  [random] k=15  max_bc=0.265±0.028  gini=0.725  entropy=3.567
